@@ -1,5 +1,9 @@
 # 保险规划师自主工作系统
 
+## 2026-11-28 20:05 CST — 领域 A v1.4 统一写入引擎与 Google 套件官方 API 双线同步上线（insurance-crm v1.3.0）
+
+独立仓库 [insurance-crm](https://github.com/gehbfarr5/insurance-crm) 发布 **`v1.3.0`**：在共享层代码化落地 v1.4 统一写入与防呆引擎（联系人含身份证号精简模板与 `客户` 原生组、日历固定 Emoji 与平台会/一对一/生日模板、锁屏标题防敏感明文拦截、伴生提醒、UNKNOWN 停写与两次读回对账），服务端完整接入 **Google People API / Calendar API v3 / Tasks API v1** 双线同步后端（独立写开关、与既有 iCloud 并行不干扰），`/crm-mcp` 扩展至 22 项工具并附带本机 OAuth 一键授权脚本。详见 [领域 A CRM 交付与版本记录](planning/crm-domain-a-delivery-2026-11-27.md)。
+
 ## 2026-11-28 19:20 CST — 领域 A 多 Agent（Antigravity/T3 Code + MUSE）`/crm-mcp` 接入打通与 v1.4 规范对齐（insurance-crm v1.2.2）
 
 独立仓库 [insurance-crm](https://github.com/gehbfarr5/insurance-crm) 发布 **`v1.2.2`**：补齐 `/crm-mcp` 的 Streamable HTTP 标准兼容（`GET 405 / DELETE 204 / ping / notifications/*`）并让 `crm_get_customer_360` 返回受控明文身份证号以消除人工复制完整信息卡中转；依据用户拍板移除历史隐私墙表述、对齐 v1.4 四件套写入与同步规范（联系人备注含身份证号且不写保单/CRM 内部字段），并确立「CRM 原生一体工作台 + Google 套件官方 API 双线并行」演进路线。详见 [领域 A CRM 交付与版本记录](planning/crm-domain-a-delivery-2026-11-27.md)。
