@@ -1,5 +1,9 @@
 # 保险规划师自主工作系统
 
+## 2026-11-28 10:50 CST — 领域 A「个人自建客户库（insurance-crm v1.2.0）」体验与视觉迭代上线
+
+独立仓库 [insurance-crm](https://github.com/gehbfarr5/insurance-crm) 发布 **`v1.2.0`**（承接 `v1.1.0` 工作台升级）：确立「晴空海蓝」主题色与全局浅化按钮层级，修复外呼记录自然日时间展示与容器/本地日期选择器时区边界，并将桌面端快捷操作升级为常显左对齐与全局斑马纹表格。详见 [领域 A CRM 交付与版本记录](planning/crm-domain-a-delivery-2026-11-27.md)。
+
 ## 2026-11-27 18:45 CST — 领域 A「个人自建客户库（insurance-crm v1.0.0）」上线交付与版本同步
 
 作为[项目总体框架 v0.2](docs/02-project-framework-v0.2.md#2-四个业务领域与横向协调)中**领域 A（客户经营）**「个人自建客户库为日常客户经营入口、公司科技个险按需同步回写」的核心落地子系统，独立仓库 [insurance-crm](https://github.com/gehbfarr5/insurance-crm) 已完成研发、全端适配与首尔生产环境容器化部署，并正式发布 **`v1.0.0`** 版本。详见 [领域 A CRM 交付与版本记录](planning/crm-domain-a-delivery-2026-11-27.md)。
