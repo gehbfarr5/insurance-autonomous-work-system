@@ -3,7 +3,7 @@
 - **记录时间**：2026-11-27 18:45 CST（最近更新：2026-11-28 CST）
 - **关联框架**：[项目总体框架 v0.2](../docs/02-project-framework-v0.2.md)（领域 A：客户经营）
 - **独立代码仓库**：<https://github.com/gehbfarr5/insurance-crm>
-- **当前发布版本**：`v1.2.1`（SemVer + Annotated Git Tag + `CHANGELOG.md`）
+- **当前发布版本**：`v1.2.2`（SemVer + Annotated Git Tag + `CHANGELOG.md`）
 
 ## 1. 交付定位与边界
 
@@ -11,7 +11,7 @@
 
 1. **个人客户主库（PostgreSQL 16，11 表）**：统一承载客户基础资料、保单汇总、仅追加沟通时间轴（`interactions`）与人工体感标签（`rapport_tag`）；身份证采用应用层 `AES-256-GCM` 加密存储与 `HMAC-SHA256` 查重。
 2. **多端筛客外呼台（Desktop + Mobile）**：支持性别、年龄、总保费、地址、外呼防重呼状态筛选与排序；支持 `tel:` 一键直拨与挂断返回速记、一键复制完整 MUSE 信息卡，以及无确认弹窗的底部 Top-Layer 5 秒「撤销」Toast（覆盖快捷外呼、客户软删除与沟通记录删除）。
-3. **MUSE / iCloud 双向同步复用**：复用 Reminders 路由规范与 CardDAV 原生分组/幂等备注格式，通过 `BASE` 快照 + `expected_etag` 执行 3-Way Diff 冲突仲裁，并严格隔离身份证/保费/保单等敏感字段不写入 iCloud。
+3. **统一写入规范与 Google 套件双线演进**：对齐 v1.4 四件套脱敏写入规范（移除旧隐私墙，外部联系人备注按 v1.4 保留身份证号、不含保单与 CRM 内部字段、原生归入 `客户` 组；日历沿用固定 Emoji 与双模板；提醒沿用四列表路由与伴生提醒；长笔记原生沉淀在 CRM）。过渡期保留既有 iCloud 同步链路，后续并行接入 Google 套件官方 API（Contacts / Calendar / Tasks）。
 4. **科技个险单账号核验与回写优先队列（Writeback-First）**：提供单账号会话状态胶囊与图形/短信验证码核验，所有回写任务经 `field_diff` 预览、人工批准、L0 OTA 指纹门禁及写后强制回读核验闭环。
 5. **多 Agent Streamable HTTP MCP（`/crm-mcp`）**：按独立 Bearer Key 隔离身份与审计日志，暴露 16 个结构化业务工具。
 
@@ -23,6 +23,7 @@
 
 ## 3. 版本演进记录
 
+- **`v1.2.2`（2026-11-28）**：打通多 Agent（Antigravity/T3 Code + MUSE）`/crm-mcp` 接入基线——补齐 Streamable HTTP `GET 405 / DELETE 204 / ping / notifications/*` 兼容与 `crm_get_customer_360` 受控明文身份证号返回（消灭手动复制完整信息卡），并移除旧隐私墙文档约束、对齐 v1.4 四件套写入规范与 Google 套件双线演进路线。
 - **`v1.2.1`（2026-11-28）**：优化移动端客户详情抽屉顶部操作按钮为双排结构（「复制完整信息卡」独立第一排且去掉括号备注，其余操作按钮统一排入第二排）。
 - **`v1.2.0`（2026-11-28）**：确立「晴空海蓝」主题色与浅化按钮层级体系；重写外呼时间为当地自然日粒度（`今天 HH:mm` / `昨天 HH:mm` / `MM-DD HH:mm` / `YYYY-MM-DD`）并修复详情日期选择器与容器 `TZ=Asia/Shanghai` 时区边界；桌面端列表改为常显左对齐快捷操作、对齐阶段下拉宽度并启用全局斑马纹。
 - **`v1.1.0`（2026-11-28）**：完成 Twenty / Linear 风格中性画布、克制动效体系、顶部跟进视图筛选（全部 / 今日待跟进 / 已逾期 / 重点跟进）与详情跟进时间轴升级。

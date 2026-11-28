@@ -1,5 +1,9 @@
 # 保险规划师自主工作系统
 
+## 2026-11-28 19:20 CST — 领域 A 多 Agent（Antigravity/T3 Code + MUSE）`/crm-mcp` 接入打通与 v1.4 规范对齐（insurance-crm v1.2.2）
+
+独立仓库 [insurance-crm](https://github.com/gehbfarr5/insurance-crm) 发布 **`v1.2.2`**：补齐 `/crm-mcp` 的 Streamable HTTP 标准兼容（`GET 405 / DELETE 204 / ping / notifications/*`）并让 `crm_get_customer_360` 返回受控明文身份证号以消除人工复制完整信息卡中转；依据用户拍板移除历史隐私墙表述、对齐 v1.4 四件套写入与同步规范（联系人备注含身份证号且不写保单/CRM 内部字段），并确立「CRM 原生一体工作台 + Google 套件官方 API 双线并行」演进路线。详见 [领域 A CRM 交付与版本记录](planning/crm-domain-a-delivery-2026-11-27.md)。
+
 ## 2026-11-28 15:20 CST — 领域 A「个人自建客户库（insurance-crm v1.2.1）」上线与体验迭代
 
 独立仓库 [insurance-crm](https://github.com/gehbfarr5/insurance-crm) 发布 **`v1.2.1`**（紧接 `v1.2.0`）：确立「晴空海蓝」主题色与全局浅化按钮层级，修复外呼记录自然日时间展示与容器/本地日期选择器时区边界，桌面端快捷操作升级为常显左对齐与全局斑马纹表格，并优化移动端客户详情顶部操作按钮为清晰双排（「复制完整信息卡」独立第一排，其余操作统一第二排）。详见 [领域 A CRM 交付与版本记录](planning/crm-domain-a-delivery-2026-11-27.md)。
