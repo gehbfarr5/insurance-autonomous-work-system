@@ -1,5 +1,9 @@
 # 保险规划师自主工作系统
 
+## 2026-12-01 · 领域 A 客户经营流程复核
+
+顾问网页已能处理筛客、原活动出席及整场复盘。下一步先接通电话邀约与活动名单，再让逐客户的二轮判断、再邀约和已有待办可以互查。原 MUSE 会话直连并行验证，真实经营结果待会后读回。[领域 A 交付与当前验收进度](planning/crm-domain-a-delivery-2026-11-27.md)
+
 ## 2026-11-28 20:05 CST — 领域 A v1.4 统一写入引擎与 Google 套件官方 API 双线同步上线（insurance-crm v1.3.0）
 
 独立仓库 [insurance-crm](https://github.com/gehbfarr5/insurance-crm) 发布 **`v1.3.0`**：在共享层代码化落地 v1.4 统一写入与防呆引擎（联系人含身份证号精简模板与 `客户` 原生组、日历固定 Emoji 与平台会/一对一/生日模板、锁屏标题防敏感明文拦截、伴生提醒、UNKNOWN 停写与两次读回对账），服务端完整接入 **Google People API / Calendar API v3 / Tasks API v1** 双线同步后端（独立写开关、与既有 iCloud 并行不干扰），`/crm-mcp` 扩展至 22 项工具并附带本机 OAuth 一键授权脚本。详见 [领域 A CRM 交付与版本记录](planning/crm-domain-a-delivery-2026-11-27.md)。
