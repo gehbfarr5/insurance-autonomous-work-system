@@ -1,5 +1,9 @@
 # 保险规划师自主工作系统
 
+## 2026-12-22 · 大项目全景复盘、领域 A（insurance-crm v2.2.0）同步与下阶段推进方向
+
+完成首尔线上版 CRM 与 GitHub 双仓库对齐：[insurance-crm](https://github.com/gehbfarr5/insurance-crm) `main` 已从 `v1.8.1` 同步至生产运行基线 **`v2.2.0`（含 2026-12-21 热修 `4b15e1c`）**，涵盖 CRM 2.0 顾问工作台、平台会两轮筛查与复盘、家庭卡 OCR 草稿、统一「保顾 Agent」多模型工作机、受限外部 MCP（`/crm-agent-mcp`）及 iCloud 提醒稳态修复。以项目既有哲学规划（[愿景](docs/00-project-vision.md) / [原则](docs/01-philosophy-and-principles.md) / [总体框架 v0.2](docs/02-project-framework-v0.2.md)）为唯一指导复盘后，确立下一阶段核心转向：**CRM 底座转入稳态按需维护，大项目主力推进转向（1）激活 A+D 真实活动闭环与 AI 周/月主动经营提案、（2）补齐领域 B 公司活动发现与客群匹配建场、（3）对领域 C 科技个险链路与同步底座做投入产出收口、（4）分层探索常规触达减负**。详见 **[2026-12-22 项目全景复盘与下阶段方向](planning/project-review-2026-12-22.md)** · [领域 A CRM 交付记录](planning/crm-domain-a-delivery-2026-11-27.md)。
+
 ## 2026-12-01 · 领域 A 客户经营流程复核
 
 顾问网页已能处理筛客、原活动出席及整场复盘。下一步先接通电话邀约与活动名单，再让逐客户的二轮判断、再邀约和已有待办可以互查。原 MUSE 会话直连并行验证，真实经营结果待会后读回。[领域 A 交付与当前验收进度](planning/crm-domain-a-delivery-2026-11-27.md)
@@ -390,6 +394,7 @@ S1 首个试点域是 **C：公司要求完成的细碎重复内部事务**；�
 
 | 用途 | 权威入口 |
 | --- | --- |
+| **最新全景复盘与推进方向（2026-12-22）** | **[2026-12-22 全景复盘与战略路线](planning/project-review-2026-12-22.md)** · [领域 A CRM 交付记录](planning/crm-domain-a-delivery-2026-11-27.md) |
 | 当前阶段与下一步 | [P0—P4 路线图](planning/roadmap.md) |
 | iCloud MCP 多 Agent 接入（2026-11-01） | **[已接入 Agent 与验收台账](planning/icloud-mcp-agent-connection-status-2026-11-01.md)** · [持续跟踪 Issue #6](https://github.com/gehbfarr5/insurance-autonomous-work-system/issues/6) |
 | 新会话启动 | **[P4 交接 Prompt](planning/p4-next-session-handoff.md)** · [P4 Issue](https://github.com/gehbfarr5/insurance-autonomous-work-system/issues/3) |
