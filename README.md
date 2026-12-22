@@ -1,8 +1,8 @@
 # 保险规划师自主工作系统
 
-## 2026-12-22 · 大项目全景复盘、领域 A（insurance-crm v2.2.0）同步与下阶段推进方向
+## 2026-12-22 · 大项目全景复盘、领域 A（insurance-crm v2.2.0）同步与 D-032 战略转向
 
-完成首尔线上版 CRM 与 GitHub 双仓库对齐：[insurance-crm](https://github.com/gehbfarr5/insurance-crm) `main` 已从 `v1.8.1` 同步至生产运行基线 **`v2.2.0`（含 2026-12-21 热修 `4b15e1c`）**，涵盖 CRM 2.0 顾问工作台、平台会两轮筛查与复盘、家庭卡 OCR 草稿、统一「保顾 Agent」多模型工作机、受限外部 MCP（`/crm-agent-mcp`）及 iCloud 提醒稳态修复。以项目既有哲学规划（[愿景](docs/00-project-vision.md) / [原则](docs/01-philosophy-and-principles.md) / [总体框架 v0.2](docs/02-project-framework-v0.2.md)）为唯一指导复盘后，确立下一阶段核心转向：**CRM 底座转入稳态按需维护，大项目主力推进转向（1）激活 A+D 真实活动闭环与 AI 周/月主动经营提案、（2）补齐领域 B 公司活动发现与客群匹配建场、（3）对领域 C 科技个险链路与同步底座做投入产出收口、（4）分层探索常规触达减负**。详见 **[2026-12-22 项目全景复盘与下阶段方向](planning/project-review-2026-12-22.md)** · [领域 A CRM 交付记录](planning/crm-domain-a-delivery-2026-11-27.md)。
+完成首尔线上版 CRM 与 GitHub 双仓库对齐：[insurance-crm](https://github.com/gehbfarr5/insurance-crm) `main` 已从 `v1.8.1` 同步至生产运行基线 **`v2.2.0`（含 2026-12-21 热修 `4b15e1c`）**。以项目既有哲学规划为唯一指导并经用户拍板确认 **[D-032](docs/03-confirmed-decisions.md#d-032战略重心上移crm-实战迭代领域-c-降级与华为google-适配2026-12-22)**：**（1）领域 C 全部降级、暂时搁置**；（2）CRM 保持**实战展业驱动的边用边改**（消除真实邀约阻塞），同时大项目重心上移至 **A+D 真实经营闭环（含华为通话录音/记录回流与 AI 周/月主动经营提案）** 与 **领域 B 活动海报发现与客群匹配建场**；（3）确认渐进接入 **Google Workspace** 官方 API 并兼顾华为一线外呼设备的磨合适配。详见 **[2026-12-22 项目全景复盘与下阶段方向](planning/project-review-2026-12-22.md)** · [领域 A CRM 交付记录](planning/crm-domain-a-delivery-2026-11-27.md)。
 
 ## 2026-12-01 · 领域 A 客户经营流程复核
 
