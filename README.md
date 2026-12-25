@@ -1,5 +1,9 @@
 # 保险规划师自主工作系统
 
+## 2026-12-25 · 领域 B → A 贯通上线：微信群活动发现接入 CRM（insurance-crm v2.5.0）
+
+完成首尔只读 `weixin-runtime` MCP 与 [insurance-crm](https://github.com/gehbfarr5/insurance-crm) 的正式集成并上线 **`v2.5.0`**（Tag `v2.5.0`）：在「平台会 → 微信活动发现」支持顾问手动勾选业务群白名单（默认零监听、绝不读取私聊或自动外发）、反提示注入隔离解析、过滤杂讯并区分报名对象（本人/代客/双轨/仅通知）、相邻 ±5 分钟图片自动标记 `⚠️ 含关键配图`（兼容 Linux 微信 4.1 V2 `.dat` 限制），并按保费/资产/等级/关键词做客观事实客户初筛（严守 D-012 不虚构关系评分）；全部结果经预览卡确认后幂等建场、加入 `screened_in` 名单，并可选按 `v1.6.1` 规范在 Google「工作 💼」日历创建空场日程（`👥 活动名称`）。`/crm-mcp` 同步扩展 3 项只读/草稿级工具（共 26 项）。详见 [领域 A CRM 交付记录](planning/crm-domain-a-delivery-2026-11-27.md) · [阶段路线图](planning/roadmap.md)。
+
 ## 2026-12-22 · 大项目复盘、Google Workspace 生产上线（CRM v2.3.0 / v2.4.0）与 Pura X 通话自动化卡点归档（D-032 / D-033）
 
 完成首尔线上 CRM 与 GitHub 双仓库对齐及同日连续交付：[insurance-crm](https://github.com/gehbfarr5/insurance-crm) `main` 从 `v1.8.1` 同步至 `v2.2.0` 后，相继上线 **`v2.3.0`**（Google Workspace 官方 API 三通道生产写入，已完成现有活跃沟通客户通讯录、近期工作日历与伴生待办的首轮生产同步及人工核对验收）与 **`v2.4.0`**（华为录音手动上传/文本粘贴复盘 + 首尔私有 `SenseVoiceSmall` 中文 ASR 过渡底座）。
