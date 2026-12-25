@@ -1,8 +1,8 @@
 # 保险规划师自主工作系统
 
-## 2026-12-25 · 领域 B → A 贯通上线：微信群活动发现接入 CRM（insurance-crm v2.5.0）
+## 2026-12-25 · 领域 B → A 贯通上线与全流程规范定稿（insurance-crm v2.5.1 · D-034）
 
-完成首尔只读 `weixin-runtime` MCP 与 [insurance-crm](https://github.com/gehbfarr5/insurance-crm) 的正式集成并上线 **`v2.5.0`**（Tag `v2.5.0`）：在「平台会 → 微信活动发现」支持顾问手动勾选业务群白名单（默认零监听、绝不读取私聊或自动外发）、反提示注入隔离解析、过滤杂讯并区分报名对象（本人/代客/双轨/仅通知）、相邻 ±5 分钟图片自动标记 `⚠️ 含关键配图`（兼容 Linux 微信 4.1 V2 `.dat` 限制），并按保费/资产/等级/关键词做客观事实客户初筛（严守 D-012 不虚构关系评分）；全部结果经预览卡确认后幂等建场、加入 `screened_in` 名单，并可选按 `v1.6.1` 规范在 Google「工作 💼」日历创建空场日程（`👥 活动名称`）。`/crm-mcp` 同步扩展 3 项只读/草稿级工具（共 26 项）。详见 [领域 A CRM 交付记录](planning/crm-domain-a-delivery-2026-11-27.md) · [阶段路线图](planning/roadmap.md)。
+完成首尔只读 `weixin-runtime` MCP 与 [insurance-crm](https://github.com/gehbfarr5/insurance-crm) 的正式集成（`v2.5.0` → **`v2.5.1`**），并结合顾问展业方式与 MUSE 旁聊核对确立 **[D-034](docs/03-confirmed-decisions.md#d-034微信群活动四级分流六项硬指标与客户优先日历时机规范2026-12-25)**（同步固化至 `insurance-ops-spec v1.6.3`）：仅监听已实证产出的白名单工作群（默认零监听/禁止私聊与外发），按 **四级分流（A 立即推进 / B 待核海报 / C 内部培训 / D 过滤忽略）** 与 **六项硬指标** 审查，跨群合并去重并识别取消/改期变更；**客户活动默认仅进 CRM 不加日历**（等首位 `📨/✅` 客户落定后再预览双写，占位永不写日历），内部培训确认后可写日历，每个场次统一追踪来源群、海报链接与报名回执。`/crm-mcp` 同步扩展 3 项只读/草稿级工具（共 26 项）。详见 [领域 A CRM 交付记录](planning/crm-domain-a-delivery-2026-11-27.md) · [阶段路线图](planning/roadmap.md)。
 
 ## 2026-12-22 · 大项目复盘、Google Workspace 生产上线（CRM v2.3.0 / v2.4.0）与 Pura X 通话自动化卡点归档（D-032 / D-033）
 
