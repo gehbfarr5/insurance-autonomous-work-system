@@ -1,5 +1,9 @@
 # 保险规划师自主工作系统
 
+## 2026-12-26 · 领域 B2（自有产品库）与科技个险「利益演示表 PDF」总框架确立（D-035 · Phase 0）
+
+完成「自有产品库 + 快捷出方案」需求在大项目中的定位与总框架拍板（**[D-035](docs/03-confirmed-decisions.md#d-035自有产品库与科技个险利益演示表-pdf-快捷生成总框架2026-12-26)**）：落在 **领域 B2（产品信息及变动，继 B1 微信群活动发现封板后）+ B → A（面访方案讲解）** 闭环（非领域 C）。明确 **P0 第一优先级产物为官方「利益演示表 PDF」导出、私有离线归档与同客户多产品横向对比**（完整计划书 H5 降级为次级可选）；采用 **方案 A 公私边界**（业务模型/UI/MCP 落 `insurance-crm`，真实资料与导出 PDF 仅存私有存储，逆向调研与敏感协议隔离于独立私有研究库/可选内网 Sidecar），并通过可插拔 `ProposalProvider` + **L1/L2/L3 三档止损分级**避免自建精算引擎与脆弱逆向维护税。本轮仅完成 Phase 0 框架落账，下一步进入 **Phase 1（Pixel 3a 只读逆向侦察）**。详见 [自有产品库与利益演示表 PDF 总框架](planning/p4-product-library-and-benefit-table-framework.md)。
+
 ## 2026-12-26 · 方向 B（L-03 一线外呼减负：拨前 3 秒速览 + 微信轻量触达分流）上线（insurance-crm v2.6.0）
 
 完成方向 B（L-03）首轮最小可用闭环交付并上线首尔生产环境：[insurance-crm](https://github.com/gehbfarr5/insurance-crm) **`v2.6.0`**（`bd114ef`，无数据库迁移，保留 12-21 本地 iCloud 补丁，`/crm/` 与 `/crm/ready` 核验通过）。本轮围绕「手机电话为主 + 微信轻量补充」的实际展业习惯，严守 **D-012**（绝不虚构关系分/热度分）、**D-010** 与 **Evidence over Claims**：
@@ -417,7 +421,7 @@ S1 首个试点域是 **C：公司要求完成的细碎重复内部事务**；�
 | 新会话启动 | **[P4 交接 Prompt](planning/p4-next-session-handoff.md)** · [P4 Issue](https://github.com/gehbfarr5/insurance-autonomous-work-system/issues/3) |
 | P3 已确认框架与递延项 | **[P3 结项与 P4 接续](planning/p3-framework-and-p4-transition.md)** |
 | 项目目标与整体关系 | [愿景](docs/00-project-vision.md) · [原则](docs/01-philosophy-and-principles.md) · [总体框架 v0.2](docs/02-project-framework-v0.2.md) |
-| 正式决定与当前缺口 | [D-001—D-031 决策日志](docs/03-confirmed-decisions.md) · [开放问题](docs/04-open-questions.md) |
+| 正式决定与当前缺口 | [D-001—D-035 决策日志](docs/03-confirmed-decisions.md) · [开放问题](docs/04-open-questions.md) |
 | 人机职责、授权及验证 | [治理原则](docs/05-autonomy-governance.md) |
 | P1 业务事实基线 | [四领域地图](planning/p1-business-map.md)，下接各领域事实记录 |
 | P2 评估与试点选择 | [候选评估结项](planning/p2-s1-candidate-assessment.md) |
